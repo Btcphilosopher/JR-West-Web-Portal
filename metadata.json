@@ -1,0 +1,6 @@
+{
+  "name": "JR West Web Portal",
+  "description": "An interactive, highly responsive replica of the JR West (West Japan Railway Company) web portal, featuring real-time train service alerts, ticket search & booking helper, ICOCA balance inquiry, interactive station maps, and tourist information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
